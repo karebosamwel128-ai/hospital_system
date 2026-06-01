@@ -1,0 +1,158 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* SMOOTH SCROLL */
+html{
+    scroll-behavior:smooth;
+}
+
+/* BODY */
+body{
+    background:linear-gradient(120deg,#2c3e50,#4ca1af);
+    color:#fff;
+}
+
+/* HEADER */
+header{
+    background:rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h2{
+    font-size:22px;
+    letter-spacing:1px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00ffd5;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:70px 20px 40px;
+}
+
+.hero h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+/* SERVICES */
+.services{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.service-box{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+/* CARDS */
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    border-radius:15px;
+    padding:30px 20px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.4s ease;
+    cursor:pointer;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+
+    /* animation start state */
+    opacity:0;
+    transform:translateY(40px);
+}
+
+/* HOVER EFFECT */
+.card:hover{
+    transform:translateY(-12px) scale(1.05);
+    background:white;
+    color:#2c3e50;
+}
+
+/* ICONS */
+.card i{
+    font-size:35px;
+    margin-bottom:10px;
+    display:block;
+}
+
+/* APPOINTMENT */
+.appointment{
+    display:flex;
+    justify-content:center;
+    padding:70px 20px;
+}
+
+form{
+    width:350px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    padding:30px;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+form h2{
+    text-align:center;
+}
+
+/* INPUTS */
+input,select{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+}
+
+/* BUTTON */
+button{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2c3e50;
+    color:white;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+    color:white;
+}
